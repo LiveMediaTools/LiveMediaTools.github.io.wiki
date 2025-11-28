@@ -60,7 +60,7 @@
 * LIVP转换器 | LIVP to JPG - 在线批量转换iPhone实况照片: https://livp.toolooz.com/zh-CN/
 * Next BConvert:Free,Fast,and File convert in Browser: https://nextbconvert.com/en
 
-##在线抠图
+## 在线抠图
 
 * Cleanup.pictures - Remove objects, people, text and defects from any picture for free: https://cleanup.pictures/
 * 水印一键去去去—免费在线去水印精灵，一键涂抹，轻松去除，无痕图片去水印，在线抠图去背景: https://quququ.cn/
@@ -123,8 +123,8 @@
 * Image to Prompt: https://imagetoprompt.com/
 * Exploring EXIF – Harley Turan: https://hturan.com/writing/exploring-exif
 
-AI一键丰胸: https://sora.moemiku.com/bigboob
-文件转换工具: https://cdkm.com/cn/toolbox
-快速抠图去背图片增强工具 - 不死鸟 - 分享为王官网: https://iui.su/2968/
-新浪微博图片无水印下载 - 不死鸟 - 分享为王官网: https://iui.su/3180/
-汉王扫描王 - 不死鸟 - 分享为王官网: https://iui.su/3620/
+* AI一键丰胸: https://sora.moemiku.com/bigboob
+* 文件转换工具: https://cdkm.com/cn/toolbox
+* 快速抠图去背图片增强工具 - 不死鸟 - 分享为王官网: https://iui.su/2968/
+* 新浪微博图片无水印下载 - 不死鸟 - 分享为王官网: https://iui.su/3180/
+* 汉王扫描王 - 不死鸟 - 分享为王官网: https://iui.su/3620/
