@@ -103,6 +103,7 @@
 * 在线免费去除图片背景 - ezpic.fun: https://ezpic.fun/zh
 
 ## AI
+
 * Lexica: https://lexica.art/
 * andreasjansson/blip-2 | Run with an API on Replicate: https://replicate.com/andreasjansson/blip-2
 * Adobe Firefly - Free Generative AI for creatives: https://www.adobe.com/products/firefly.html
